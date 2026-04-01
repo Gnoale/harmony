@@ -216,3 +216,11 @@ cargo fmt --all     # Rust formatter
 
 [harmony-format]: https://cookbook.openai.com/articles/openai-harmony
 [gpt-oss]: https://openai.com/open-models
+
+
+#### 4. Build a new Python wheel release for Linux
+
+`docker build . -t cross-compile/linux -f build.dockerfile`
+
+`docker run --rm -v .:/io docker.io/cross-compile/linux
+bck-i-search: docker run_`
